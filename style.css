@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(184, 210, 107);
+}
+.total{
+    background-color: red;
+    height: 500vh;
+    width: 100vh;
+    margin-left: 25rem;
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+.filters{
+    text-align: center;
+    word-spacing: 50px;
+    size: 48rem;
+}
